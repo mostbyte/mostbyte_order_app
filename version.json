@@ -1,38 +1,29 @@
 {
-    "version": "1.2.24",
-    "download_url": "https://github.com/mostbyte/mostbyte_order_app/releases/download/v1.2.24/Unipos_Order.exe",
+    "version": "1.2.25",
+    "download_url": "https://github.com/mostbyte/mostbyte_order_app/releases/download/v1.2.25/Unipos_Order.exe",
     "cafe": {
-        "version": "1.2.24",
+        "version": "1.2.25",
         "min_version": "1.0.0",
         "force_update": false,
-        "download_url": "https://github.com/mostbyte/mostbyte_order_app/releases/download/v1.2.24/Unipos_Order.exe",
+        "download_url": "https://github.com/mostbyte/mostbyte_order_app/releases/download/v1.2.25/Unipos_Order.exe",
         "changes": {
             "ru": [
-                "Официанты: появился режим личного телефона официанта — вход без отдельной регистрации, удобные вкладки, приём и печать QR-заказов, работа при плохом интернете, блокировка экрана и отвязка телефона администратором",
-                "Смена: в окне смены теперь видны погашения долгов, наличные в кассе, размен при открытии и закрытии, а также заказы, закрытые из админки",
-                "Кухня: в кухонном чеке печатаются этаж и номер стола, чтобы блюда быстрее находили гостя",
-                "QR-заказы: новые заказы и вызовы официанта приходят мгновенно, нажатие на уведомление сразу открывает нужный заказ, а повторные заказы с одного адреса помечаются и их можно отклонить",
-                "Оплата и чеки: закрытие заказа не прерывается при сбое фискализации — данные чека отправляются повторно автоматически, окно оплаты не закрывается при ошибке, а долг не теряется",
-                "Безопасность: PIN-коды сотрудников хранятся надёжнее, а из журналов работы убраны лишние служебные данные",
-                "Стабильность: исправлен сбой при закрытии смены и входе кассира, сообщения об ошибках стали понятнее, в том числе когда склад недоступен"
+                "Остатки склада: на карточках меню видно, сколько блюд осталось, а при нехватке продажа останавливается; продать в обход можно по PIN-коду ответственного сотрудника",
+                "Оплата: закрытие заказа больше не зависает при плохом интернете и не создаёт дублей при повторной оплате, печать и фискализация идут в фоне",
+                "Фото блюд и товаров загружаются быстрее за счёт уменьшенных изображений",
+                "Исправлены тексты ошибок на русском, узбекском и английском"
             ],
             "uz": [
-                "Ofitsiantlar: ofitsiantning shaxsiy telefoni rejimi qo'shildi — alohida ro'yxatdan o'tmasdan kirish, qulay bo'limlar, QR-buyurtmalarni qabul qilish va chop etish, internet yomon bo'lganda ishlash, ekranni bloklash va administrator tomonidan telefonni uzish",
-                "Smena: smena oynasida endi qarzlarni to'lash, kassadagi naqd pul, smena ochilishi va yopilishidagi mayda pul hamda admin paneldan yopilgan buyurtmalar ko'rinadi",
-                "Oshxona: oshxona chekida qavat va stol raqami chop etiladi, taomlar mehmonga tezroq yetib boradi",
-                "QR-buyurtmalar: yangi buyurtmalar va ofitsiant chaqiruvlari darhol keladi, bildirishnomani bosish kerakli buyurtmani ochadi, bitta manzildan kelgan takroriy buyurtmalar belgilanadi va ularni rad etish mumkin",
-                "To'lov va cheklar: fiskallashtirishda xatolik bo'lsa ham buyurtma yopiladi — chek ma'lumotlari avtomatik qayta yuboriladi, xatolikda to'lov oynasi yopilmaydi va qarz yo'qolmaydi",
-                "Xavfsizlik: xodimlarning PIN-kodlari ishonchliroq saqlanadi, ish jurnallaridan ortiqcha xizmat ma'lumotlari olib tashlandi",
-                "Barqarorlik: smenani yopish va kassir kirishidagi nosozlik tuzatildi, xato xabarlari, jumladan ombor mavjud bo'lmaganda, tushunarliroq bo'ldi"
+                "Ombor qoldiqlari: menyu kartochkalarida nechta taom qolgani ko'rinadi, yetishmaganda sotuv to'xtatiladi; mas'ul xodimning PIN-kodi bilan chetlab o'tib sotish mumkin",
+                "To'lov: internet yomon bo'lganda buyurtmani yopish endi qotib qolmaydi va qayta to'lovda dublikat yaratmaydi, chop etish va fiskallashtirish fonda bajariladi",
+                "Taom va mahsulot rasmlari kichraytirilgan tasvirlar hisobiga tezroq yuklanadi",
+                "Rus, o'zbek va ingliz tillaridagi xato matnlari tuzatildi"
             ],
             "en": [
-                "Waiters: new personal waiter phone mode — sign in without separate registration, handy tabs, accept and print QR orders, keep working on a weak connection, screen lock and remote unlinking by the administrator",
-                "Shift: the shift window now shows debt repayments, cash in the register, change at shift opening and closing, and orders closed from the admin panel",
-                "Kitchen: kitchen tickets now include the floor and table number so dishes reach guests faster",
-                "QR orders: new orders and waiter calls arrive instantly, tapping a notification opens the right order, and repeat orders from the same address are flagged and can be declined",
-                "Payments and receipts: orders close even if fiscalization fails — receipt data is resent automatically, the payment window stays open on errors, and debts are never lost",
-                "Security: staff PIN codes are stored more securely and unnecessary technical data has been removed from logs",
-                "Stability: fixed a crash when closing a shift or signing in as a cashier, and error messages are clearer, including when the warehouse is unavailable"
+                "Stock levels: menu cards show how many dishes are left and sales stop when stock runs out; a responsible employee can override with their PIN",
+                "Payments: closing an order no longer hangs on a weak connection and no longer creates duplicates on repeated payment; printing and fiscalization run in the background",
+                "Dish and product photos load faster thanks to smaller preview images",
+                "Fixed error texts in Russian, Uzbek and English"
             ]
         }
     },
